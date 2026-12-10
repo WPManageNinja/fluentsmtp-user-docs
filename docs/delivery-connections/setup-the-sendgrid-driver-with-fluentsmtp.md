@@ -23,7 +23,8 @@ This opens the connection form, where you provide:
 
 - **From Email** and **From Name**
 - **Force Sender Name**: uses this connection's **From Name**, whatever name the sending plugin set.
-- **API Key**: obtained from your SendGrid account via the **Create API Key** link, described in the next section. The key only needs **Mail Send** permission.
+- **API Key**: obtained from your SendGrid account, described in the next section. The key only needs **Mail Send** permission. The **Get your API key** sidebar beside the form also lists these steps.
+- **API Region**: keep **Global** unless your SendGrid account or subuser uses EU data residency, then choose **EU**. SendGrid refuses EU accounts on the global API with a "not authorized to send mail based on their regional attribute" error.
 
 ![Sender Settings and SendGrid API Settings on the Add Connection Form](/images/delivery-connections/setup-the-sendgrid-driver-with-fluentsmtp/4.-Add-Connection-Page-2.webp)
 

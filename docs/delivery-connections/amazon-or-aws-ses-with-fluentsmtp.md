@@ -19,7 +19,7 @@ This opens the Amazon SES connection form, where you provide:
 - **Force From Email** (recommended, on by default): sends everything not already routed to another connection from this **From Email**, whatever address the sending plugin set.
 - **Force Sender Name**: uses this connection's **From Name**, whatever name the sending plugin set.
 - **Set the return-path to match the From Email**: sends bounce notices back to the **From Email** address.
-- **Access Key**, **Secret Key**, and **Region**, obtained from the **AWS Console**.
+- **Access Key**, **Secret Key**, and **Region**, obtained from the **AWS Console**. The **Get your AWS keys** sidebar beside the form also lists these steps.
 
 ![Sender Settings and Amazon SES API Settings on the Add Connection Form](/images/delivery-connections/amazon-or-aws-ses-with-fluentsmtp/FluentSMTP-Amazon-AWS-SES-Configure-scaled.webp)
 
@@ -66,13 +66,16 @@ Review the **Permissions summary**, confirming both policies are listed, then cl
 
 ![Permissions Summary with Add Permissions Button](/images/delivery-connections/amazon-or-aws-ses-with-fluentsmtp/FluentSMTP-Amazon-AWS-SES-Configure-5-scaled.webp)
 
+> [!Note]
+> If you prefer a narrower custom policy, the only permission FluentSMTP needs to send is `ses:SendRawEmail`. Add `ses:ListIdentities` and `ses:GetSendQuota` as well so FluentSMTP can show your verified senders and sending limits. Without them, the connection still saves and sends, and FluentSMTP shows a note instead of your senders and limits.
+
 ### Identify Your AWS Region
 
 From the user's page, click the region menu in the top-right corner to see which region you're working in.
 
 ![Region Menu with N Virginia Highlighted](/images/delivery-connections/amazon-or-aws-ses-with-fluentsmtp/FluentSMTP-Amazon-AWS-SES-Configure-6-scaled.webp)
 
-Our region here is **US East (N. Virginia)**, `us-east-1`. Use whichever region your SES identity is verified in.
+Our region here is **US East (N. Virginia)**, `us-east-1`. Use whichever region your SES identity is verified in. The **Region** dropdown in FluentSMTP lists every region where Amazon SES is available, including newer ones such as Europe (Spain), Asia Pacific (Melbourne, Taipei, New Zealand, Thailand), and Mexico (Central).
 
 > [!Note]
 > FluentSMTP also supports **EU Sovereign Cloud (Germany, Brandenburg)** `[eusc-de-east-1]` in the Region dropdown, alongside the regular EU regions like Frankfurt, Milan, and Stockholm. This is a separate AWS partition (`aws-eusc`), so your IAM user and SES identity need to be created in an AWS European Sovereign Cloud account. The credentials from your regular AWS account won't work here.

@@ -22,8 +22,8 @@ This opens the connection form, where you provide:
 
 - **From Email** and **From Name**
 - **Force Sender Name**: uses this connection's **From Name**, whatever name the sending plugin set.
-- **API Key**: obtained from your Elastic Email account via the **Get API Key** link, described in the next section.
-- **Email Type**: choose **Transactional** for individual messages like password resets and order confirmations, or **Marketing** for bulk emails like newsletters and campaigns.
+- **API Key**: obtained from your Elastic Email account, described in the next section. The **Get your API key** sidebar beside the form also lists these steps.
+- **Email Type**: choose **Transactional** for individual messages like password resets and order confirmations, or **Marketing** for bulk emails like newsletters and campaigns. Marketing emails get an unsubscribe link from Elastic Email, and every recipient, CC and BCC included, gets a copy of their own. Emails with their own List-Unsubscribe header, such as newsletters, are always sent as marketing.
 
 ![empty add connection form for elastic email](/images/delivery-connections/configure-elastic-email-with-fluentsmtp/3.webp)
 
@@ -33,11 +33,14 @@ The rest of this guide walks through getting the **API Key** from Elastic Email,
 
 Learn how to get the API Key from **Elastic Email** by following the steps with the screenshots below –
 
-First, log into your [Elastic Email Account](https://elasticemail.com/account#/settings/new/manage-api), click the **Settings** section from the left sidebar, and select the **Create additional API Key** option.
+First, log into your [Elastic Email Account](https://app.elasticemail.com/), click the **Settings** section from the left sidebar, and select the **Create additional API Key** option.
 
 ![settings tab in elastic email account](/images/delivery-connections/configure-elastic-email-with-fluentsmtp/4.webp)
 
-Give your **API Key** a **Name** as per your requirements. You can also set the **Expiration Date** and access restrictions if needed. Then give the necessary **Custom Permissions** and click the **Create** button, and your API key will be created.
+Give your **API Key** a **Name** as per your requirements. You can also set the **Expiration Date** and access restrictions if needed. Then choose **Custom Permissions**, allow the key to send email (**Send Http**) and to view the account, and click the **Create** button. Your API key will be created.
+
+> [!Note]
+> FluentSMTP sends through Elastic Email's v4 API and checks the connection by reading your account, so the key needs both permissions. Make sure your sending domain is added and verified in Elastic Email before you send.
 
 ![create api key page in elastic email](/images/delivery-connections/configure-elastic-email-with-fluentsmtp/5.webp)
 

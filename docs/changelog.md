@@ -2,6 +2,57 @@
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in FluentSMTP.
 
+## FluentSMTP v2.5.0
+
+_Released on December 7, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Redesigns the connection form, with a sidebar of setup steps for every email service
+• Adds the SparkPost EU region and the remaining Amazon SES regions
+• Adds custom headers on Brevo and SMTP2GO
+• Adds inline images on toSend, Brevo and Elastic Email
+• Adds the SMTP server's reason for a failed send to the email log
+```
+
+```markdown [🚀 Improvements]
+• Moves Elastic Email to its v4 API
+• Improves security: the Elastic Email and toSend API keys are sent in a header, not the URL
+```
+
+```markdown [🐞 Bug fixes]
+• Fixes errors on Netcore
+• Fixes non-UTF-8 email on Elastic Email
+• Fixes non-ASCII text lost on resend, and other minor issues
+```
+
+:::
+
+## FluentSMTP v2.4.5
+
+_Released on November 4, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Adds the SendGrid EU region and an API region choice for SMTP2GO
+• Adds support for in-memory attachments (such as generated PDF invoices) and inline images on API providers
+• Adds a warning before resending a logged email whose attachments can't be included
+```
+
+```markdown [🚀 Improvements]
+• Improves SMTP and Amazon SES connection settings: safer credential changes and better validation
+• Improves the admin UI: a clearer dashboard heatmap, better dark mode contrast, a badge for simulated emails, and formatted counts
+```
+
+```markdown [🐞 Bug fixes]
+• Fixes Reply-To and sender address issues on several providers, and broken emails on Mailgun and PepiPost
+• Fixes empty message IDs in the email log, PHP 8.5 deprecation notices, and other minor issues
+```
+
+:::
+
 ## FluentSMTP v2.4.1
 
 _Released on September 27, 2026_

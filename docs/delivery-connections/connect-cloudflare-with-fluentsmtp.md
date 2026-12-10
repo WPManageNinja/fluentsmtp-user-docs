@@ -47,6 +47,9 @@ First, log into your [Cloudflare Account API Tokens](https://dash.cloudflare.com
 
 ![Create Token Button on Cloudflare Account API Tokens Page](/images/delivery-connections/connect-cloudflare-with-fluentsmtp/03-cloudflare-api-tokens.webp)
 
+> [!Note]
+> For a shortcut, click the **Create a Cloudflare API token** link in the **Get your API token** sidebar beside the FluentSMTP connection form. It opens Cloudflare's token form with the **Email Sending** edit permission already filled in, so you only need to pick your account, keep **Entire Account**, and create the token. If you enter your **Cloudflare Account ID** in the form first, the link goes straight to that account.
+
 Now, give your token a **Token name**, set **Permission policies** to **Custom**, add a policy scoped to **Entire Account**, then search for **Email** and check both **Read** and **Edit** under **Email & Messaging → Email Sending**.
 
 ![Custom Permission Policy for Email Sending](/images/delivery-connections/connect-cloudflare-with-fluentsmtp/04-cloudflare-token-permissions.webp)

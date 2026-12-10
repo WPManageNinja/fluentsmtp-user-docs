@@ -21,7 +21,8 @@ This opens the connection form, where you provide:
 
 - **From Email** and **From Name**
 - **Force Sender Name**: Uses this connection's **From Name**, whatever name the sending plugin set.
-- **API Key**: Obtained from your SMTP2GO account via the **Create API Key** link, described in the next section.
+- **API Key**: Obtained from your SMTP2GO account, described in the next section. The **Get your API key** sidebar beside the form also lists these steps.
+- **API Region**: Choose **Global**, **EU**, **US**, or **AU**. This picks the SMTP2GO API servers your emails go through, so choose the one closest to your web server. Your API key works with every region.
 
 ![Sender Settings and SMTP2GO API Settings on the Add Connection Form](/images/delivery-connections/configure-smtp2go-in-fluentsmtp-to-send-emails/add-credetials-3.webp)
 

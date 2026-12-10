@@ -23,7 +23,9 @@ This opens the connection form, where you provide:
 
 - **From Email** and **From Name**
 - **Force Sender Name**: uses this connection's **From Name**, whatever name the sending plugin set.
-- **API Key**: obtained from your SparkPost account via the **Get API Key** link, described in the next section.
+- **API Key**: obtained from your SparkPost account, described in the next section. The **Get your API key** sidebar beside the form also lists these steps.
+- **Account Region**: choose **US** or **EU**, matching the region your SparkPost account was created in. US and EU are separate accounts, and an EU API key works only with EU.
+- **Email Type**: **Transactional** is selected by default. Transactional mail, such as password resets, gets no SparkPost unsubscribe link. Choose **Marketing** for newsletters and campaigns. Emails with their own List-Unsubscribe header, such as newsletters, are always sent as marketing.
 
 ![Sender Settings and SparkPost API Settings on the Add Connection Form](/images/delivery-connections/configure-sparkpost-with-fluentsmtp/Add-Connection-page-scaled.webp)
 
@@ -33,11 +35,11 @@ The rest of this guide walks through getting the **API Key** from SparkPost, the
 
 Learn how to get the API Key from **SparkPost** by following the steps with the screenshots below –
 
-First, log into your [SparkPost Account](https://login.sparkpost.com/u/login?state=hKFo2SBBRGo5eUIxbDRRdmVWczJnU1l0d1MxazNXdUFiNTZXb6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIDQ5em5yWTRrSW5kc1hHc2RUbUdCV0RtTWQ2TDhTOWlJo2NpZNkgUXR5QVJpOEZoTlpUZ2xCWXdPNWRTeXpzZG5RdmR4Q3k), click the **Configuration** section from the top navbar, select the **API Keys** tab, and press the **Create API Key** button to get your desired API key.
+First, log into your [SparkPost Account](https://app.sparkpost.com/) (or [app.eu.sparkpost.com](https://app.eu.sparkpost.com/) for an EU account), click the **Configuration** section from the top navbar, select the **API Keys** tab, and press the **Create API Key** button to get your desired API key.
 
 ![Dashboard of SparkPost](/images/delivery-connections/configure-sparkpost-with-fluentsmtp/SparkPost-dashboard.webp)
 
-Give your **API Key** a **Name** according to your requirements and click the **Create API Key** button, and your API will be created.
+Give your **API Key** a **Name** according to your requirements, give it the **Transmissions: Read/Write** permission, and click the **Create API Key** button, and your API will be created.
 
 ![Create API Key page](/images/delivery-connections/configure-sparkpost-with-fluentsmtp/Create-API-Key-page.webp)
 

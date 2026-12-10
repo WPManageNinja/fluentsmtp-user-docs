@@ -6,14 +6,11 @@ FluentSMTP is free. The email service you connect handles delivery and sets the 
 
 toSend is our email delivery service, from the team behind FluentSMTP. We recommend it for contact-form notifications, password resets, WooCommerce emails, and sites with growing or uneven sending volume.
 
-Its published rate is $0.30 per 1,000 emails — that's $3 for 10,000 — with no monthly minimum. Unlimited sending domains and all features are included. The first 10,000 emails are free; this is an introductory allowance, not a monthly free plan.
+It costs $5 a month per workspace, with 12,500 emails included. Above that, each extra email uses a prepaid credit at $0.40 per 1,000, and credits never expire. Unlimited sending domains and all features are included. New accounts get a 30-day free trial with 5,000 emails and no credit card required.
 
 [Set up toSend](/connect-tosend-with-fluentsmtp) · [Sign up for toSend](https://tosend.com/?fluent-smtp=connect)
 
-For example, at that rate, 5,000 emails cost $1.50 and 50,000 cost $15, before introductory credits. You pay for usage rather than a monthly email bundle.
-
-> [!Note]
-> The public toSend site currently labels signup as early access — check availability when you register.
+For example, at that rate, 12,500 emails a month cost $5, 50,000 cost $20, and 100,000 cost $40.
 
 ## Choose by How You Send
 
@@ -31,7 +28,7 @@ Pricing checked September 8, 2026. Amounts are in USD. Monthly subscriptions bel
 
 | Provider | Free Option & Starting Price | When to Consider It |
 |---|---|---|
-| [toSend](/connect-tosend-with-fluentsmtp) — our recommendation | First 10,000 emails free, then $0.30/1,000. No monthly minimum. | WordPress sites, stores, and agencies wanting usage-based pricing and a direct FluentSMTP connection. |
+| [toSend](/connect-tosend-with-fluentsmtp) — our recommendation | 30-day free trial with 5,000 emails, no card. Then $5/month per workspace with 12,500 emails included, and $0.40/1,000 beyond that (checked December 10, 2026). | WordPress sites, stores, and agencies wanting simple, low monthly pricing and a direct FluentSMTP connection. |
 | [Amazon SES](/amazon-or-aws-ses-with-fluentsmtp) | $0.10/1,000 for à-la-carte outbound sending; Essentials starts at $0.16/1,000. Attachment data and extras are additional. | Technical users prioritizing low sending costs and comfortable managing AWS. New accounts start on Essentials; you can switch to à-la-carte. |
 | [Mailgun](/configure-mailgun-with-fluentsmtp) | Free: 100/day. Basic: $15/month for 10,000. | Teams using email APIs, webhooks, and inbound routes. Basic includes one sending domain and one day of logs. |
 | [SendGrid](/setup-the-sendgrid-driver-with-fluentsmtp) | Trial: 100/day for 60 days. Essentials: $19.95/month for 50,000. | Sites already using Twilio SendGrid or needing its templates and delivery tooling. The trial is time-limited. |
