@@ -28,7 +28,7 @@ If FluentCRM is active, an **Exclude FluentCRM Emails** switch appears under **L
 
 ### Delete Logs
 
-**Delete Logs** controls how long a logged email stays before FluentSMTP deletes it. Options run from 7 days to 2 years. Shorter is kinder to the database — resend or export any failed mail you still need to debug before that window closes.
+**Delete Logs** controls how long a logged email stays before FluentSMTP deletes it. Options run from 7 days to 2 years. Shorter is kinder to the database — resend any failed mail you still need to debug before that window closes.
 
 ### Email Simulation
 
