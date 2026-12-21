@@ -192,6 +192,7 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: 'Email Logs', link: '/fluentsmtp-email-logs-feature' },
+          { text: 'Remove All FluentSMTP Data', link: '/remove-fluentsmtp-data' },
         ]
       }
     ]
